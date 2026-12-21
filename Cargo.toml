@@ -1,6 +1,6 @@
 [package]
 name = "agent-blame"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "The git blame of agents. See who's to blame for this slop code."
 license = "Apache-2.0"
